@@ -1,0 +1,6 @@
+@mini_amazon_HostAddress = http://localhost:5215
+
+GET {{mini_amazon_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
